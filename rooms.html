@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accommodation - Twice Happy Lodge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+    <div id="preloader"><div class="loader-content"><img src="Assets/logo.png" alt="Loading..."><div class="loader-bar"></div></div></div>
+    <div class="scroll-indicator-container"><div class="scroll-indicator-bar" id="scrollIndicator"></div></div>
+
+    <nav id="navbar" class="sticky">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="Assets/logo.png" alt="Twice Happy Lodge Logo">
+                <span class="logo-text" style="color: var(--primary-red);">Twice Happy</span>
+            </a>
+            <div class="mobile-menu-btn" id="menuBtn"><span class="material-symbols-outlined" style="color: var(--dark-text);">menu</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" style="color: var(--dark-text);">Home</a></li>
+                <li><a href="about.html" style="color: var(--dark-text);">About</a></li>
+                <li><a href="rooms.html" style="color: var(--primary-red);">Rooms</a></li>
+                <li><a href="services.html" style="color: var(--dark-text);">Services</a></li>
+                <li><a href="gallery.html" style="color: var(--dark-text);">Gallery</a></li>
+                <li><a href="contact.html" style="color: var(--dark-text);">Contact</a></li>
+                <li><a href="#" class="btn btn-primary btn-sm open-booking">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="experience" style="height: 300px; margin-top: 80px;">
+        <div class="experience-bg"><img src="Assets/inside.jpg" alt="Rooms"></div>
+        <div class="container"><div class="experience-content"><h1>Accommodation</h1><p>Luxury and Comfort in the heart of Maamba</p></div></div>
+    </header>
+
+    <section class="rooms-page">
+        <div class="container">
+            <div class="room-grid">
+                <!-- Single Room -->
+                <div class="room-card" data-aos="fade-up">
+                    <div class="room-img">
+                        <img src="Assets/641329373_122123797863148406_5658487559031886083_n.jpg" alt="Single Room">
+                        <div class="room-price">K500 / night</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Single Room</h3>
+                        <div class="room-features">
+                            <span><span class="material-symbols-outlined">bed</span> 1 Queen Bed</span>
+                            <span><span class="material-symbols-outlined">bathtub</span> Private Bath</span>
+                            <span><span class="material-symbols-outlined">wifi</span> Free WiFi</span>
+                        </div>
+                        <button class="btn btn-gold w-100 open-booking">Book Now</button>
+                    </div>
+                </div>
+                
+                <!-- Double Room -->
+                <div class="room-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="room-img">
+                        <img src="Assets/inside.jpg" alt="Double Room">
+                        <div class="room-price">K600 / night</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Double Room</h3>
+                        <div class="room-features">
+                            <span><span class="material-symbols-outlined">king_bed</span> 1 King Bed</span>
+                            <span><span class="material-symbols-outlined">shower</span> Luxury Bath</span>
+                            <span><span class="material-symbols-outlined">tv</span> Smart TV</span>
+                        </div>
+                        <button class="btn btn-gold w-100 open-booking">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Executive Room (Implied from Business flyer) -->
+                <div class="room-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="room-img">
+                        <img src="Assets/inside.jpg" alt="Executive Room">
+                        <div class="room-price">K850 / night</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Suite</h3>
+                        <div class="room-features">
+                            <span><span class="material-symbols-outlined">workspace_premium</span> Executive Desk</span>
+                            <span><span class="material-symbols-outlined">wifi_tethering</span> Starlink Internet</span>
+                            <span><span class="material-symbols-outlined">coffee_maker</span> Mini Bar</span>
+                        </div>
+                        <button class="btn btn-gold w-100 open-booking">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Section -->
+    <section class="social" style="padding: 60px 0; text-align: center; background: var(--white);">
+        <div class="container">
+            <h3 style="margin-bottom: 20px;">Follow Our Journey</h3>
+            <div class="social-icons" style="justify-content: center;">
+                <a href="https://www.tiktok.com/@twicehappylodge" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p style="margin-top: 15px; color: var(--medium-text);">@twicehappylodge</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>Twice Happy</h2>
+                    <p>Your sanctuary of peace in Maamba. We provide affordable luxury and warm hospitality for families and travelers alike.</p>
+                    <div class="about-tagline" style="font-size: 1.2rem; color: var(--accent-gold);">“No Regrets.”</div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="services.html">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="rooms.html">Accommodation</a></li>
+                        <li><a href="services.html">Events & Parties</a></li>
+                        <li><a href="services.html">Swimming Pool</a></li>
+                        <li><a href="services.html">Weekend Getaways</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get special offers and updates.</p>
+                    <div class="form-group" style="margin-top: 15px;">
+                        <input type="email" placeholder="Your email" style="background: rgba(255,255,255,0.1); border-color: #333; color: white;">
+                        <button class="btn btn-primary btn-sm" style="margin-top: 10px; width: 100%;">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Twice Happy Lodge - Maamba. All rights reserved. | Designed with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="close-modal"><span class="material-symbols-outlined">close</span></div>
+            <div class="section-title" style="margin-bottom: 30px;">
+                <span>Reservations</span>
+                <h2>Book Your Stay</h2>
+            </div>
+            <form id="bookingForm">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="form-group"><label>Arrival Date</label><input type="date" required></div>
+                    <div class="form-group"><label>Departure Date</label><input type="date" required></div>
+                </div>
+                <div class="form-group">
+                    <label>Room Type</label>
+                    <select style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #ddd;">
+                        <option>Single Room (K500)</option>
+                        <option>Double Room (K600)</option>
+                        <option>Executive Suite (K850)</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Full Name</label><input type="text" placeholder="Enter your name" required></div>
+                <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="Enter your phone number" required></div>
+                <button type="submit" class="btn btn-primary w-100">Confirm Booking Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
